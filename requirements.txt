@@ -1,7 +1,4 @@
-tensorflow
-opencv-python
-matplotlib
-numpy
 streamlit
-pandas
-scikit-learn
+tensorflow
+numpy
+pillow
